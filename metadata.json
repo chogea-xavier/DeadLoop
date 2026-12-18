@@ -1,0 +1,6 @@
+{
+  "name": "DEADLOOP",
+  "description": "An interactive cyberpunk terminal hacking game with Mr. Robot and Watch Dogs inspired storytelling, real-time network simulations, a malware-triage game crack lab, procedural synth audio, multiple endings, and a downloadable local CLI runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
